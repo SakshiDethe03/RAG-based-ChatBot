@@ -1,0 +1,11 @@
+os
+re
+math
+python-dotenv
+langchain
+langchain-openrouter
+langchain-core
+streamlit
+langchain-docling
+langchain-huggingface
+langchain-text-splitters
