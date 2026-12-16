@@ -1,11 +1,11 @@
-os
-re
-math
 python-dotenv
 langchain
 langchain-openrouter
 langchain-core
 streamlit
 langchain-docling
+docling-slim[standard]
 langchain-huggingface
+sentence-transformers
 langchain-text-splitters
+tiktoken
